@@ -1,0 +1,8 @@
+{
+  "name": "مریدا",
+  "description": "پیش‌نمایش فروشگاه اینترنتی مریدا—فروش آنلاین انواع محصولات خاص،",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#FDF6F6"/>
+  <ellipse cx="205" cy="336" rx="115" ry="15" fill="#EBD5D8"/>
+  <!-- Back notebook shadow -->
+  <rect x="116" y="86" width="176" height="236" rx="18" fill="#E8C6CC"/>
+  <!-- Planner cover -->
+  <rect x="108" y="76" width="176" height="236" rx="18" fill="#FCE5E8" stroke="#DFB5BC" stroke-width="3"/>
+  <!-- Spine binding -->
+  <rect x="108" y="76" width="24" height="236" rx="10" fill="#F4C8CF"/>
+  <!-- Label frame on cover -->
+  <rect x="150" y="114" width="108" height="72" rx="12" fill="#FFFDFD" stroke="#DFB5BC" stroke-width="2.5"/>
+  <!-- Delicate bow graphic inside label -->
+  <path d="M202 146C191 136 178 140 180 150C182 158 194 155 202 149Z" fill="#B83242"/>
+  <path d="M206 146C217 136 230 140 228 150C226 158 214 155 206 149Z" fill="#B83242"/>
+  <circle cx="204" cy="148" r="4.5" fill="#D44A5B"/>
+  <line x1="170" y1="168" x2="238" y2="168" stroke="#DFB5BC" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Ribbon bookmark -->
+  <path d="M238 312V346L247 338L256 346V312Z" fill="#B83242"/>
+  <!-- Matching pastel gel pen -->
+  <g transform="rotate(-12 315 210)">
+    <rect x="302" y="106" width="20" height="195" rx="10" fill="#FFFDFD" stroke="#DFB5BC" stroke-width="2.5"/>
+    <rect x="302" y="106" width="20" height="44" rx="10" fill="#F4C8CF"/>
+    <rect x="320" y="118" width="5" height="46" rx="2.5" fill="#C9A26D"/>
+    <path d="M306 300L312 322L318 300Z" fill="#B83242"/>
+  </g>
+  <!-- Cute sticker sheet peeking -->
+  <rect x="82" y="218" width="66" height="84" rx="10" transform="rotate(-8 82 218)" fill="#FFFDFD" stroke="#E5BFC5" stroke-width="2"/>
+  <circle cx="108" cy="244" r="9" fill="#F4A3B0"/>
+  <circle cx="128" cy="264" r="7" fill="#B83242"/>
+  <circle cx="106" cy="276" r="6" fill="#E3B36E"/>
+</svg>

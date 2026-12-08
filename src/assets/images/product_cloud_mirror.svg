@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#FDF6F6"/>
+  <ellipse cx="200" cy="340" rx="95" ry="15" fill="#EBD5D8"/>
+  <!-- Base tray -->
+  <rect x="118" y="308" width="164" height="28" rx="14" fill="#F7D8DC" stroke="#E5BFC5" stroke-width="3"/>
+  <rect x="184" y="276" width="32" height="36" rx="10" fill="#F4C7CE" stroke="#E5BFC5" stroke-width="3"/>
+  <!-- Wavy irregular Pinterest cloud mirror frame -->
+  <path d="M198 62C222 52 246 66 258 84C282 88 302 108 300 136C318 156 314 188 296 206C306 232 292 262 264 268C246 286 218 286 200 278C182 286 154 286 136 268C108 262 94 232 104 206C86 188 82 156 100 136C98 108 118 88 142 84C154 66 178 52 198 62Z" fill="#FCE7EA" stroke="#DFB4BC" stroke-width="5"/>
+  <!-- Inner mirror glass -->
+  <path d="M198 78C217 70 236 81 247 96C267 100 284 116 282 140C297 156 293 184 278 199C287 220 275 245 251 250C236 265 214 265 200 258C186 265 164 265 149 250C125 245 113 220 122 199C107 184 103 156 118 140C116 116 133 100 153 96C164 81 183 70 198 78Z" fill="url(#mirrorGrad)" stroke="#EBC9CF" stroke-width="2.5"/>
+  <!-- Glass highlights -->
+  <path d="M142 126L182 86" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" opacity="0.75"/>
+  <path d="M150 144L198 96" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" opacity="0.65"/>
+  <path d="M222 232L262 192" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.5"/>
+  <!-- Tiny bow decal on bottom of mirror -->
+  <path d="M198 294C188 286 176 289 178 298C179 305 190 302 198 297Z" fill="#B83242"/>
+  <path d="M202 294C212 286 224 289 222 298C221 305 210 302 202 297Z" fill="#B83242"/>
+  <circle cx="200" cy="296" r="4" fill="#D44A5B"/>
+  <defs>
+    <linearGradient id="mirrorGrad" x1="115" y1="80" x2="285" y2="255" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFDFD"/>
+      <stop offset="0.55" stop-color="#F6EFF2"/>
+      <stop offset="1" stop-color="#ECE0E5"/>
+    </linearGradient>
+  </defs>
+</svg>
